@@ -17,5 +17,13 @@ Per activiteit kan je vanop locatie ingeven:
 
 De gegevens worden lokaal op het toestel opgeslagen.
 
-De app is gebouwd in Kotlin met Jetpack Compose. Open de branch met de app in
-Android Studio om hem te bouwen.
+De app is gebouwd in Kotlin met Jetpack Compose.
+
+## Bouwen en starten
+
+1. Open de repository in Android Studio.
+2. Wacht tot Gradle gesynchroniseerd is.
+3. Start de app op een toestel of emulator met Android 8.0 (API 26) of nieuwer.
+
+De invoer gebeurt volledig offline; de gegevens worden lokaal op het toestel
+opgeslagen in `activiteiten.json`.
